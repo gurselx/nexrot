@@ -23,17 +23,17 @@
 <body>
 <main>
   <h1>NEXROT – Privacy Policy</h1>
-  <p class="meta">Effective date: November 26, 2026</p>
+  <p class="meta">Effective date: December 14, 2026</p>
 
   <div class="box">
-    <p><strong>Short version:</strong> Your photos and videos never leave your device: all editing happens on the phone, and we have no servers, accounts or analytics. The app is free and shows ads from Google AdMob; AdMob collects some device data to show and measure ads, as described in section 6.</p>
+    <p><strong>Short version:</strong> Your photos and videos never leave your device: all editing happens on the phone, and we have no servers and no accounts. The app is free and shows ads from Google AdMob, which collects some device data to show and measure ads (section 6). The on-device person detection library from Google may send diagnostic data to Google (section 7).</p>
   </div>
 
   <h2>1. Who we are</h2>
   <p>NEXROT is a photo and video effects app for Android, published on Google Play by the NEXROT developer ("we"). This policy explains how the app handles your information.</p>
 
   <h2>2. Information we collect</h2>
-  <p>We (the developer) do not collect or receive any personal data. We have no servers and no accounts, and we do not collect names, email addresses, contacts, usage statistics or crash reports. The only data that leaves your device is what Google's ad service collects to show ads (section 6).</p>
+  <p>We (the developer) do not collect or receive any personal data. We have no servers and no accounts, and we do not collect names, email addresses, contacts, usage statistics or crash reports. The only data that leaves your device is what Google's ad service collects to show ads (section 6) and the diagnostics of Google's ML Kit library (section 7).</p>
 
   <h2>3. Photos, videos, camera and microphone</h2>
   <p>To apply effects, the app works with media that you choose or capture:</p>
@@ -43,7 +43,7 @@
     <li><strong>Microphone</strong> (optional): used only while you record a video with the in-app camera, to include its sound.</li>
     <li><strong>Exports</strong> are saved to your device's gallery, and are shared only if you tap <em>Share</em> and choose an app yourself.</li>
   </ul>
-  <p>Temporary files created while rendering are kept in the app's private storage and deleted afterwards. Your media is never uploaded anywhere, including to the ad service.</p>
+  <p>Temporary files created while rendering are kept in the app's private storage and deleted afterwards. Your media is never uploaded anywhere, including to the ad service or to ML Kit.</p>
 
   <h2>4. Permissions</h2>
   <table>
@@ -57,7 +57,7 @@
   <p>You can deny or revoke camera and microphone access at any time in Android settings; the rest of the app keeps working.</p>
 
   <h2>5. Data stored on your device</h2>
-  <p>Your saved presets are stored in the app's private storage on your device. They are removed when you uninstall the app or clear its data.</p>
+  <p>Your saved presets and your last unfinished edit (its settings and a copy of the photos, video or music it uses, so that you can continue later) are stored in the app's private storage on your device. The saved edit is replaced when you edit something else. All of it is removed when you uninstall the app or clear its data.</p>
 
   <h2>6. Advertising (Google AdMob)</h2>
   <p>NEXROT shows full-screen ads from time to time when you export (every second tap on <em>Export</em>). The ads are served by Google AdMob, a service of Google LLC. To show, limit and measure ads and to prevent fraud, AdMob may collect and process:</p>
@@ -69,18 +69,21 @@
   </ul>
   <p>Depending on your consent and region, ads may be personalised. In the European Economic Area, the UK and Switzerland, the app asks for your consent with Google's consent form before any ads are requested; you can change your choice at any time with <em>PRIVACY</em> on the home screen. Everywhere, you can reset or delete your advertising ID and opt out of personalised ads in Android settings (<em>Settings &gt; Privacy &gt; Ads</em>).</p>
   <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
-  <p>Apart from this, we share no data with anyone. Video processing uses the open-source FFmpeg library, which runs entirely on your device.</p>
+  <p>Apart from this and section 7, we share no data with anyone. Video processing uses the open-source FFmpeg library, which runs entirely on your device.</p>
 
-  <h2>7. Purchases</h2>
+  <h2>7. Person detection (Google ML Kit)</h2>
+  <p>The <em>PERSON</em> feature, which applies effects only to a person or only to the background, uses Google ML Kit Selfie Segmentation. Your photos and videos are analysed entirely on your device and are never sent to Google or to us. ML Kit may however contact Google servers and send information about the device and the app (such as device model, OS version, app version, a per-installation identifier) and performance and error data, which Google uses for diagnostics and to improve ML Kit. More details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</p>
+
+  <h2>8. Purchases</h2>
   <p>NEXROT offers an optional one-time purchase that removes ads. Payment is handled entirely by Google Play under Google's terms; we never see your card or payment details. The app only receives Google Play's confirmation that the purchase exists, and stores that on your device.</p>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>NEXROT is not directed at children under 13 and does not knowingly collect information from anyone, including children.</p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>10. Changes to this policy</h2>
   <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>Questions about this policy: <a href="mailto:gurselxgurel@gmail.com">gurselxgurel@gmail.com</a></p>
 </main>
 </body>
